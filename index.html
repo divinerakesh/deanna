@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Deanna's 1st Birthday Invitation</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#6e1f2f;--gold:#c9a45c;--gold2:#f0d79a;--blush:#fde4ea;--pink:#f4b6c6;--ivory:#fffaf3;--peach:#ffd9c7}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-snap-type:y proximity;scroll-behavior:smooth}
+body{font-family:Montserrat,sans-serif;background:var(--blush);color:var(--wine);overflow-x:hidden}
+body.lock{overflow:hidden;height:100vh}
+h1,h2,h3,.pf{font-family:'Playfair Display',serif}
+.hw{font-family:'Great Vibes',cursive}
+.gold{background:linear-gradient(90deg,#a8802f,#f0d79a,#b48a35,#f7e4b0,#a8802f);-webkit-background-clip:text;background-clip:text;color:transparent}
+section.pg{min-height:100vh;min-height:100svh;scroll-snap-align:start;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:28px 20px;overflow:hidden}
+.frame{position:absolute;inset:10px;border:1.5px solid var(--gold);border-radius:18px;pointer-events:none}
+.frame:after{content:"";position:absolute;inset:5px;border:1px solid rgba(201,164,92,.5);border-radius:14px}
+.sm{font-size:11px;letter-spacing:.28em;text-transform:uppercase;font-weight:600}
+.rev{opacity:0;transform:translateY(18px);transition:1s}
+.in .rev{opacity:1;transform:none}
+.in .rev:nth-child(2){transition-delay:.3s}.in .rev:nth-child(3){transition-delay:.6s}.in .rev:nth-child(4){transition-delay:.9s}.in .rev:nth-child(5){transition-delay:1.2s}.in .rev:nth-child(6){transition-delay:1.5s}.in .rev:nth-child(7){transition-delay:1.8s}
+.btn{display:inline-block;margin:6px;padding:12px 22px;border-radius:30px;border:0;font:600 12px Montserrat;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:linear-gradient(135deg,#8a2a3d,var(--wine));box-shadow:0 4px 14px rgba(110,31,47,.35),inset 0 0 0 1.5px var(--gold);text-decoration:none;cursor:pointer}
+.btn.g{background:linear-gradient(135deg,#e8c982,#b48a35);color:#4a1420;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+/* floating deco */
+#fx{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
+.fl{position:absolute;top:-30px;will-change:transform;animation:fall linear forwards}
+@keyframes fall{to{transform:translate(var(--dx),110vh) rotate(var(--r))}}
+.bf{position:absolute;font-size:26px;animation:fly 9s ease-in-out infinite;opacity:.9;filter:drop-shadow(0 3px 3px rgba(0,0,0,.2))}
+@keyframes fly{0%,100%{transform:translate(0,0) rotate(-8deg)}50%{transform:translate(18px,-26px) rotate(10deg) scale(1.1)}}
+.spark{position:absolute;width:6px;height:6px;border-radius:50%;background:radial-gradient(#fff,var(--gold2),transparent);animation:tw 3s infinite}
+@keyframes tw{0%,100%{opacity:0;transform:scale(.3)}50%{opacity:1;transform:scale(1.3)}}
+/* PAGE 1 */
+#cover{position:fixed;inset:0;z-index:50;background:radial-gradient(circle at 50% 40%,#fff4f6,var(--blush) 55%,#f6c3d0);display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity 1.2s,visibility 1.2s;perspective:1200px;overflow:hidden}
+#cover.gone{opacity:0;visibility:hidden}
+#book{width:min(74vw,310px);aspect-ratio:3/4.2;position:relative;transform-style:preserve-3d;transform:rotateY(-14deg) rotateX(4deg);transition:transform 1.6s;cursor:pointer;animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{margin-top:-10px}}
+#book .back{position:absolute;inset:0;background:var(--ivory);border-radius:6px 14px 14px 6px;box-shadow:0 20px 40px rgba(110,31,47,.4)}
+#book .back b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:italic 22px 'Playfair Display';color:var(--wine);text-align:center;padding:20px}
+#book .front{position:absolute;inset:0;transform-origin:left center;border-radius:6px 14px 14px 6px;background:linear-gradient(135deg,#a63a55,var(--wine) 60%,#4d1220);box-shadow:inset 0 0 0 7px #8a2a3d,inset 0 0 0 9px var(--gold),inset 0 0 40px rgba(0,0,0,.4);transition:transform 1.8s cubic-bezier(.6,.05,.3,1);overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--gold2);backface-visibility:hidden}
+#book .front .ph{position:absolute;left:14px;right:14px;top:34%;height:30%;background:url(photos/photo12.jpg) center 30%/cover;filter:blur(2.5px) brightness(.8);animation:zoom 14s ease-in-out infinite alternate;border-radius:10px;opacity:.85}
+@keyframes zoom{to{transform:scale(1.2)}}
+#book .front *{position:relative}
+#book .front .ph{position:absolute}
+#book.open{transform:rotateY(0) rotateX(0) scale(1.05)}
+#book.open .front{transform:rotateY(-165deg)}
+.cap{margin-top:34px;font:500 12px Montserrat;letter-spacing:.3em;text-transform:uppercase;color:var(--wine);animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.4}}
+/* PAGE 2 */
+#p2{background:linear-gradient(#fff1f3,var(--ivory) 50%,var(--peach))}
+.circ{width:min(38vw,138px);aspect-ratio:1;border-radius:50%;border:3px solid var(--gold);box-shadow:0 0 0 5px #fff,0 8px 24px rgba(110,31,47,.3);background:url(photos/photo12.jpg) center 25%/cover;margin:10px auto}
+#p2 h1{font-size:clamp(40px,14vw,64px);line-height:1}
+#p2 p.msg{font-size:11px;line-height:1.45;max-width:330px;margin:4px auto;white-space:pre-line;min-height:170px}
+.det{display:flex;gap:6px;justify-content:center;margin-top:8px;flex-wrap:wrap;font-size:12px;font-weight:600}
+.det span{background:#fff;border:1px solid var(--gold);border-radius:14px;padding:6px 11px}
+/* PAGE 3 */
+#p3{background:linear-gradient(#fbd3dd,var(--blush))}
+#scroll{width:min(86vw,340px);position:relative;margin-top:6px}
+.rod{height:18px;border-radius:9px;background:linear-gradient(#f0d79a,#a8802f,#f0d79a);box-shadow:0 3px 6px rgba(0,0,0,.3);position:relative;z-index:2}
+#sc-body{background:var(--ivory);border:2px solid var(--gold);border-top:0;max-height:0;overflow:hidden;transition:max-height 1.6s ease;margin:0 8px;padding:0 14px;box-shadow:0 8px 20px rgba(110,31,47,.2)}
+#scroll.open #sc-body{max-height:340px;padding:14px}
+#tassel{position:absolute;right:20px;top:0;width:30px;touch-action:none;z-index:3;cursor:grab;transition:transform .3s}
+#tassel i{display:block;width:2px;height:60px;background:var(--gold);margin:12px auto 0}
+#tassel b{display:block;width:26px;height:44px;margin:0 2px;border-radius:50% 50% 30% 30%;background:linear-gradient(90deg,#b48a35,#f0d79a,#b48a35);box-shadow:0 3px 5px rgba(0,0,0,.3)}
+#finger{position:absolute;right:2px;top:92px;font-size:30px;animation:tug 1.4s infinite;z-index:4;pointer-events:none}
+@keyframes tug{50%{transform:translateY(22px)}}
+#scroll.open #finger,#scroll.open #hint{display:none}
+#cd{display:flex;gap:8px;margin:14px 0 4px}
+#cd div{background:var(--wine);color:var(--gold2);border-radius:12px;padding:8px 0;width:62px;box-shadow:inset 0 0 0 1px var(--gold)}
+#cd b{display:block;font:700 22px 'Playfair Display'}#cd small{font-size:8.5px;letter-spacing:.15em;text-transform:uppercase}
+/* PAGE 4 */
+#p4{background:linear-gradient(#fff4f6,var(--peach))}
+.car{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;width:100%;gap:0;-webkit-overflow-scrolling:touch;scrollbar-width:none;perspective:900px;padding:8px 0}
+.car::-webkit-scrollbar{display:none}
+.car>.slide{flex:0 0 100%;scroll-snap-align:center;display:flex;justify-content:center}
+.card{width:min(78vw,300px);background:#fff;border:2px solid var(--gold);border-radius:20px;padding:14px 14px 18px;box-shadow:0 12px 28px rgba(110,31,47,.25);transition:transform .4s}
+.card svg{width:100%;height:150px;border-radius:12px;background:linear-gradient(#ffe9ef,#ffd1dc)}
+.card h3{font-size:21px;margin:10px 0 2px}.card .t{font-size:12px;font-weight:600;color:#9a6f1f}.card p{font-size:12px;line-height:1.5;margin-top:6px}
+.dots{display:flex;gap:8px;justify-content:center;margin:10px 0;z-index:2;position:relative}
+.dots i{width:8px;height:8px;border-radius:50%;background:rgba(110,31,47,.25);transition:.3s}.dots i.on{background:var(--wine);width:22px;border-radius:5px}
+/* PAGE 5 */
+#p5{background:linear-gradient(#fff,var(--blush))}
+#p5 .slide{padding:0 14px}
+.ph-card{width:min(76vw,290px);background:#fff;padding:8px 8px 12px;border-radius:6px;box-shadow:0 10px 24px rgba(0,0,0,.25);transform:rotate(-1.5deg)}
+.slide:nth-child(even) .ph-card{transform:rotate(1.5deg)}
+.ph-card img{width:100%;height:min(46vh,340px);object-fit:contain;background:#f6e3e8;display:block;border-radius:3px}.mo{display:block;font:600 10px Montserrat;letter-spacing:.2em;text-transform:uppercase;color:#9a6f1f;margin-top:6px}
+.ph-card p{font:24px 'Great Vibes';margin-top:8px;color:var(--wine)}
+#lb{position:fixed;inset:0;background:rgba(40,8,16,.95);z-index:99;display:none;align-items:center;justify-content:center}
+#lb.on{display:flex}#lb img{max-width:96vw;max-height:88vh;border-radius:6px}
+#lb button{position:absolute;top:16px;right:18px;font-size:30px;background:none;border:0;color:#fff}
+#lbc{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:var(--gold2);font:26px 'Great Vibes'}
+/* PAGE 6 */
+#p6{background:radial-gradient(circle at 50% 30%,#8c2c40,var(--wine) 60%,#4a1220);color:var(--gold2)}
+#p6 h1{font-size:clamp(34px,11vw,54px);line-height:1.1;margin:10px 0}
+#p6 .frame{border-color:var(--gold2)}
+#p6 .box{border:1px solid var(--gold);padding:14px 18px;border-radius:14px;margin-top:12px;background:rgba(0,0,0,.18);font-size:13px;line-height:1.8}
+/* PAGE 7 */
+#p7{background:linear-gradient(#fff3f5,var(--blush))}
+#map{display:block;width:min(86vw,340px);border:2px solid var(--gold);border-radius:18px;box-shadow:0 10px 24px rgba(110,31,47,.25);margin:12px 0;overflow:hidden;background:#f9ecd9}
+#map svg{display:block;width:100%}
+.pin{animation:drop 2s ease-in-out infinite}@keyframes drop{50%{transform:translateY(-8px)}}
+/* PAGE 8 */
+#p8{background:linear-gradient(#ffe0e8,var(--ivory) 70%,var(--peach))}
+#p8 h2{font-size:clamp(22px,7vw,30px);line-height:1.25;margin:6px 0}
+.heart{position:absolute;bottom:-20px;animation:up 7s linear infinite;opacity:.7}
+@keyframes up{to{transform:translateY(-110vh) rotate(20deg)}}
+#mus{position:fixed;right:14px;bottom:16px;z-index:80;width:46px;height:46px;border-radius:50%;border:2px solid var(--gold);background:var(--wine);color:var(--gold2);font-size:18px;display:none;box-shadow:0 4px 12px rgba(0,0,0,.4)}
+.mq{width:calc(100% + 40px);margin:18px -20px 0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}.mt{display:flex;gap:10px;width:max-content;animation:roll 45s linear infinite;will-change:transform}@keyframes roll{from{transform:translateX(-50%)}to{transform:translateX(0)}}.mt img{height:min(30vh,210px);width:auto;display:block;border-radius:10px;border:2px solid var(--gold)}
+#su,.su{position:absolute;left:28px;bottom:26px;font:600 11px Montserrat;letter-spacing:.22em;color:var(--wine);opacity:0;pointer-events:none}#su.on,.su.on{opacity:1;animation:blink 1.2s ease-in-out infinite}@keyframes blink{0%,100%{opacity:1}50%{opacity:.1}}
+@media (max-height:640px){.circ{width:108px}#p2 p.msg{font-size:11px}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:0s!important}}
+</style></head>
+<body class="lock">
+<audio id="au" src="song.mp3" loop preload="auto" playsinline></audio>
+<div id="fx"></div>
+<button id="mus" aria-label="Play or pause music">♪</button>
+
+<!-- PAGE 1 -->
+<div id="cover">
+  <div class="sparks"></div>
+  <div id="book" role="button" aria-label="Tap the book to open">
+    <div class="back"><b>With Love<br>&amp; Blessings</b></div>
+    <div class="front"><div class="ph"></div>
+      <div style="font-size:30px">🦋 🌹 🦋</div>
+      <div class="sm" style="margin-top:6px">1st Birthday</div>
+      <div class="pf gold" style="font-size:38px;letter-spacing:.08em;margin:10px 0;text-shadow:0 2px 6px rgba(0,0,0,.6)">DEANNA</div>
+      <div style="color:#fff;text-shadow:0 1px 4px #000;font:italic 14px 'Playfair Display'">Turning One</div>
+    </div>
+  </div>
+  <div class="cap">Tap the Book to Open</div>
+</div>
+
+<main>
+<!-- PAGE 2 -->
+<section class="pg" id="p2"><div class="frame"></div>
+  <div class="sm rev" style="font-size:10px">With Love and Blessings</div>
+  <div class="rev" style="font-size:11px;letter-spacing:.2em;margin-top:6px">YOU ARE CORDIALLY INVITED TO CELEBRATE</div>
+  <div class="circ rev"></div>
+  <h1 class="rev gold">DEANNA’S</h1>
+  <div class="pf rev" style="font-size:15px;letter-spacing:.18em">FIRST BIRTHDAY</div>
+  <div class="hw rev" style="font-size:27px;margin:2px 0">Our Little Princess is Turning ONE!</div>
+  <p class="msg rev" id="typed" data-t="“May the Lord bless you, protect you, guide your steps, fill your heart with joy, and grant you good health, peace, wisdom, and many more beautiful years in His presence.” — Numbers 6:24–26&#10;&#10;One year of little smiles, tiny hands, precious memories and endless love! Join us as we celebrate this beautiful milestone filled with laughter, love, blessings and happiness. Your presence will make our celebration even more special!"></p>
+  
+  <div class="rev" style="font-size:12px;margin-top:8px">Rakesh &amp; Ramani</div>
+  <div id="su">SCROLL UP ↑</div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="pg" id="p3"><div class="frame"></div>
+  <div class="sm">Save the Date</div>
+  <div class="hw" style="font-size:30px">Deanna turns ONE</div>
+  <div id="scroll">
+    <div class="rod"></div>
+    <div id="tassel"><i></i><b></b></div><div id="finger">👆</div>
+    <div id="sc-body">
+      <div style="font-size:22px">✝️ 🌹 🦋</div>
+      <div class="pf" style="font-size:26px;margin:6px 0">Thursday</div>
+      <div class="pf gold" style="font-size:34px;line-height:1">17 December</div>
+      <div class="pf" style="font-size:22px">2026</div>
+      <div style="font-size:14px;margin:8px 0;font-weight:600">7:30 PM</div>
+      <div style="font-size:13px">📍 Our place</div>
+    </div>
+    <div class="rod" style="margin-top:0"></div>
+  </div>
+  <div id="hint" class="sm" style="font-size:10px;margin-top:10px;animation:pulse 2s infinite">Pull the tassel to open</div>
+  <div id="cd"><div><b id="d">0</b><small>Days</small></div><div><b id="h">0</b><small>Hours</small></div><div><b id="m">0</b><small>Min</small></div><div><b id="s">0</b><small>Sec</small></div></div>
+  <button class="btn" id="cal">📅 Add to Calendar</button>
+</section>
+
+<!-- PAGE 5 -->
+<section class="pg" id="p5"><div class="frame"></div>
+  <div class="pf gold" style="font-size:28px;letter-spacing:.06em">365 DAYS OF LOVE</div>
+  <div class="hw" style="font-size:22px;margin:2px 0 10px">One Year of Little Moments, Endless Memories.</div>
+  <div class="car" id="gal"></div>
+  <div class="dots" id="gdots"></div>
+  <div style="font-size:10px;letter-spacing:.2em" class="sm">Tap a photo for full screen</div>
+</section>
+
+<!-- PAGE 6 -->
+<section class="pg" id="p6"><div class="frame"></div>
+  <div style="font-size:30px">🌹 🦋 🌹</div>
+  <div class="sm">Let the celebration begin!</div>
+  <h1 class="gold">DEANNA<br>TURNS ONE!</h1>
+  <img src="photos/closing.jpg" alt="Deanna" style="display:block;height:min(42vh,330px);width:auto;max-width:86%;margin:18px auto 0;border-radius:16px;border:3px solid var(--gold);box-shadow:0 10px 28px rgba(0,0,0,.45)">
+  <div class="hw" style="font-size:26px;margin-top:12px">Join us for a night of love &amp; laughter</div>
+</section>
+
+<!-- PAGE 7 -->
+<section class="pg" id="p7"><div class="frame"></div>
+  <div class="sm">Birthday Location</div>
+  <h2 class="pf" style="font-size:30px;margin:4px 0">Our place</h2>
+  <a id="map" href="https://maps.app.goo.gl/fwhuqRqvKKt3sHdX7?g_st=ic" target="_blank" rel="noopener" aria-label="Open in Google Maps">
+    <svg viewBox="0 0 340 220"><rect width="340" height="220" fill="#f9ecd9"/><path d="M0 150Q90 120 170 150T340 130" stroke="#fff" stroke-width="16" fill="none"/><path d="M60 0L120 220M240 0L200 220" stroke="#fff" stroke-width="10"/><rect x="20" y="20" width="60" height="50" rx="8" fill="#d9ead3"/><rect x="250" y="150" width="70" height="50" rx="8" fill="#d9ead3"/><circle cx="270" cy="50" r="22" fill="#cfe6f2"/><g font-size="20"><text x="30" y="190">🌸</text><text x="300" y="100">🌹</text><text x="100" y="60">🦋</text></g><g class="pin"><path d="M170 40c-22 0-36 16-36 34 0 26 36 62 36 62s36-36 36-62c0-18-14-34-36-34z" fill="#c9a45c" stroke="#8a6a1f" stroke-width="2"/><circle cx="170" cy="74" r="13" fill="#6e1f2f"/></g></svg>
+  </a>
+  <div style="font-size:13px;font-weight:600;margin-bottom:6px">📍 Thursday, 17 December 2026 · 7:30 PM</div>
+  <div style="font-size:12px;margin-bottom:8px">Tap the map for the exact location</div>
+  <div><a class="btn" href="https://maps.app.goo.gl/fwhuqRqvKKt3sHdX7?g_st=ic" target="_blank" rel="noopener">Get Directions</a><button class="btn g" id="copy">Copy Address</button></div>
+</section>
+
+<!-- PAGE 8 -->
+<section class="pg" id="p8"><div class="frame"></div>
+  <div style="font-size:26px">🌹 🦋 🌹</div>
+  <div class="circ" style="background-image:url(photos/parents.jpg);background-position:center;background-size:cover;width:min(80vw,310px);aspect-ratio:3/2;border-radius:16px"></div>
+  <h2 class="pf">WE CAN’T WAIT TO<br>CELEBRATE WITH YOU!</h2>
+  <div class="hw" style="font-size:27px">Our Little Princess DEANNA is turning ONE!</div>
+  <p style="font-size:12.5px;max-width:300px;margin:6px 0">Your presence, love and blessings mean the world to us.</p>
+  <div class="pf" style="font-size:15px;letter-spacing:.1em;margin:8px 0">WITH LOVE,<br>RAKESH RAMANI</div>
+  <button class="btn" id="again">Celebrate With Us</button>
+</section>
+</main>
+<div id="lb"><button aria-label="Close">×</button><img alt=""><div id="lbc"></div></div>
+
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)};
+var au=$('#au'),mus=$('#mus'),fx=$('#fx'),playing=false,fade;
+/* sparkles + butterflies */
+document.querySelectorAll('section.pg,#cover').forEach(function(s){
+  for(var i=0;i<4;i++){var b=document.createElement('div');b.className='bf';b.textContent='🦋';b.style.cssText='left:'+(Math.random()*85)+'%;top:'+(Math.random()*85)+'%;animation-delay:-'+(Math.random()*8)+'s;font-size:'+(18+Math.random()*14)+'px';b.style.pointerEvents='none';s.appendChild(b)}
+  for(var j=0;j<7;j++){var p=document.createElement('div');p.className='spark';p.style.cssText='left:'+(Math.random()*100)+'%;top:'+(Math.random()*100)+'%;animation-delay:-'+(Math.random()*3)+'s';s.appendChild(p)}
+});
+/* hearts on last page */
+for(var h=0;h<6;h++){var e=document.createElement('div');e.className='heart';e.textContent=['💗','💖','🤍'][h%3];e.style.cssText='left:'+(8+h*15)+'%;font-size:'+(16+h*2)+'px;animation-delay:-'+(h*1.3)+'s';$('#p8').appendChild(e)}
+/* petals / confetti */
+function burst(n,emo){for(var i=0;i<n;i++){var f=document.createElement('div');f.className='fl';f.textContent=emo[i%emo.length];f.style.cssText='left:'+(Math.random()*100)+'vw;font-size:'+(14+Math.random()*16)+'px;--dx:'+((Math.random()-.5)*160)+'px;--r:'+(Math.random()*720)+'deg;animation-duration:'+(3+Math.random()*3.5)+'s;animation-delay:'+(Math.random()*1.2)+'s';fx.appendChild(f);setTimeout(function(x){x.remove()},8000,f)}}
+/* music */
+function setIcon(){mus.textContent=playing?'❚❚':'♪'}
+function play(){au.volume=0;var p=au.play();if(p&&p.then)p.then(function(){playing=true;setIcon();clearInterval(fade);fade=setInterval(function(){if(au.volume<.5)au.volume=Math.min(.5,au.volume+.025);else clearInterval(fade)},150)}).catch(function(){playing=false;setIcon()})}
+mus.onclick=function(){if(playing){au.pause();playing=false}else{play();return}setIcon()};
+document.addEventListener('visibilitychange',function(){if(document.hidden&&playing)au.pause();else if(playing)au.play().catch(function(){})});
+/* open book */
+var opened=false;
+function openBook(){if(opened)return;opened=true;$('#book').classList.add('open');play();mus.style.display='block';burst(40,['🌸','🌹','🌷','🦋']);
+  setTimeout(function(){$('#cover').classList.add('gone');document.body.classList.remove('lock');window.scrollTo(0,0);reveal();typeIt()},1900)}
+$('#book').addEventListener('click',openBook);
+/* reveal on view */
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in')}})},{threshold:.35});
+function reveal(){document.querySelectorAll('section.pg').forEach(function(s){io.observe(s)})}
+/* typing */
+function typeIt(){var el=$('#typed'),t=el.dataset.t,i=0;el.textContent='';var iv=setInterval(function(){el.textContent=t.slice(0,++i);if(i>=t.length){clearInterval(iv);$('#su').classList.add('on')}},16)}
+/* tassel */
+var sc=$('#scroll'),ts=$('#tassel'),sy=null;
+function openScroll(){if(sc.classList.contains('open'))return;sc.classList.add('open');ts.style.transform='translateY(0)';burst(45,['🦋','🌸','🎉','✨','🌹'])}
+ts.addEventListener('click',openScroll);
+ts.addEventListener('pointerdown',function(e){sy=e.clientY;ts.setPointerCapture(e.pointerId)});
+ts.addEventListener('pointermove',function(e){if(sy==null)return;var d=Math.max(0,Math.min(60,e.clientY-sy));ts.style.transform='translateY('+d+'px)';if(d>40){sy=null;openScroll()}});
+ts.addEventListener('pointerup',function(){sy=null;if(!sc.classList.contains('open'))ts.style.transform=''});
+/* countdown */
+var T=new Date(2026,11,17,19,30,0);
+function tick(){var d=Math.max(0,T-new Date()),s=Math.floor(d/1000);
+  $('#d').textContent=Math.floor(s/86400);$('#h').textContent=Math.floor(s%86400/3600);$('#m').textContent=Math.floor(s%3600/60);$('#s').textContent=s%60}
+tick();setInterval(tick,1000);
+/* calendar (.ics) */
+$('#cal').onclick=function(){
+  var ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Deanna Birthday//EN','BEGIN:VEVENT','UID:deanna-1st-birthday-20261217@invite','DTSTAMP:20261201T000000Z','DTSTART:20261217T193000','DTEND:20261217T223000','SUMMARY:Deanna\'s 1st Birthday Celebration','LOCATION:Our place','DESCRIPTION:Join us to celebrate Deanna turning ONE! Cake cutting at 8:30 PM. Map: https://maps.app.goo.gl/fwhuqRqvKKt3sHdX7','BEGIN:VALARM','TRIGGER:-PT2H','ACTION:DISPLAY','DESCRIPTION:Deanna\'s Birthday','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
+  var b=new Blob([ics],{type:'text/calendar'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='Deanna-1st-Birthday.ics';document.body.appendChild(a);a.click();a.remove()};
+/* carousels */
+function dots(car,box){var sl=car.children,n=sl.length;for(var i=0;i<n;i++){var d=document.createElement('i');box.appendChild(d)}
+  function upd(){var i=Math.round(car.scrollLeft/car.clientWidth);[].forEach.call(box.children,function(d,k){d.className=k==i?'on':''})}
+  car.addEventListener('scroll',function(){requestAnimationFrame(upd)});upd();
+  [].forEach.call(box.children,function(d,k){d.onclick=function(){car.scrollTo({left:k*car.clientWidth,behavior:'smooth'})}})}
+var caps=['Our little bundle of joy.','Tiny hands, endless love.','The smile that brightens our world.','Our happiest blessing.','Our little queen, born to shine.','Every moment with you is precious.','Our little mermaid, our little dreamer.','Daddy’s little copy, Mummy’s whole heart.','Our little chef, cooking up joy.','Ten months of giggles and love.','Blooming more beautiful each day.','One year of unforgettable memories.'];
+var mon=['1 Month','2 Months','3 Months','4 Months','5 Months','6 Months','7 Months','8 Months','9 Months','10 Months','11 Months','1 Year'];
+var order=[1,2,3,4,5,6,7,8,9,10,11,12],gal=$('#gal');
+order.forEach(function(n,i){var s=document.createElement('div');s.className='slide';s.innerHTML='<div class="ph-card"><img loading="lazy" src="photos/photo'+n+'.jpg" alt="Deanna"><small class="mo">'+mon[i]+'</small><p>'+caps[i]+'</p></div>';
+  s.querySelector('img').onclick=function(){var lb=$('#lb');lb.querySelector('img').src='photos/photo'+n+'.jpg';$('#lbc').textContent=caps[i];lb.classList.add('on')};gal.appendChild(s)});
+dots(gal,$('#gdots'));
+$('#lb').onclick=function(){this.classList.remove('on')};
+/* location */
+$('#copy').onclick=function(){var t='Our place – https://maps.app.goo.gl/fwhuqRqvKKt3sHdX7?g_st=ic',b=this;
+  function ok(){b.textContent='Copied ✓';setTimeout(function(){b.textContent='Copy Address'},2000)}
+  if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(ok);
+  else{var x=document.createElement('textarea');x.value=t;document.body.appendChild(x);x.select();try{document.execCommand('copy')}catch(e){}x.remove();ok()}};
+['#p3','#p5','#p6','#p7'].forEach(function(id){var d=document.createElement('div');d.className='su on';d.textContent='SCROLL UP ↑';$(id).appendChild(d)});
+/* restart */
+$('#again').onclick=function(){window.scrollTo({top:0,behavior:'smooth'});sc.classList.remove('open');ts.style.transform='';burst(30,['💗','🦋','🌸'])};
+})();
+</script>
+</body></html>
